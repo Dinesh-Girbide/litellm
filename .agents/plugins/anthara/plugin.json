@@ -1,0 +1,11 @@
+{
+  "name": "anthara",
+  "displayName": "Anthara",
+  "version": "0.2.0",
+  "description": "Runs the Anthara SDLC chain (discovery, spec, plan, build, review) under your organisation's standards and memory in Fabric, and records every review in Fabric's findings ledger.",
+  "suggestedPrompts": [
+    "/anthara:start I want to add account lockout to the login flow",
+    "Plan the spec in docs/specs with /anthara:planner",
+    "Review my open pull request with /anthara:code-review"
+  ]
+}
