@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fabric": {
+      "serverUrl": "http://localhost:8000/mcp/anthara"
+    }
+  }
+}
